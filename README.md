@@ -1,4 +1,4 @@
-# Pzza_Sales_Analysis-SQL
+# Pizza_Sales_Analysis-SQL
 This project showcases a complete end-to-end SQL analysis of a pizza sales dataset. It includes data cleaning, KPI calculations, and exploratory analysis to uncover key business insights. Using SQL, I extracted meaningful trends related to revenue, order patterns, and product performance. This repository highlights my ability to write analytical SQL queries, structure datasets for reporting, and build insight-driven outputs.
 
 Project Objectives
